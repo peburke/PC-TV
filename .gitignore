@@ -1,0 +1,25 @@
+# Local NVIDIA SDK files and compiler output
+/ngx/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.lib
+*.dll
+*.log
+*.tmp
+.vs/
+.vscode/
+.env*
+# Recordings and test media
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+*.webm
+*.png
+*.jpg
+*.jpeg
