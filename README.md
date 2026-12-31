@@ -36,3 +36,7 @@ See [video quality and compatibility](VIDEO-QUALITY.md) for renderer fallbacks, 
 ## Dependencies
 
 The NVIDIA NGX SDK files, compiled programs and recordings are excluded from version control. The NVENC interface header retains NVIDIA's license notice. The application icon is a supplied project asset. No additional redistribution rights are granted for third-party materials.
+
+## License
+
+PC TV's original source code and documentation are released under [The Unlicense](LICENSE). The supplied TV icon and third-party components are excluded from this dedication. The [NVENC header](nvEncodeAPI.h) retains its own license, and the separately downloaded NGX SDK remains subject to NVIDIA's terms.
